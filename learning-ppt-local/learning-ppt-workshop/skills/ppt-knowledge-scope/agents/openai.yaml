@@ -1,0 +1,4 @@
+interface:
+  display_name: "确认知识边界"
+  short_description: "确认学习目标与知识范围，明确概念之间的依赖、因果和对比关系"
+  default_prompt: "使用 $ppt-knowledge-scope 按学习 PPT 工作坊流程完成当前阶段。"

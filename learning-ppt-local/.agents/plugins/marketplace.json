@@ -1,0 +1,20 @@
+{
+  "name": "learning-ppt-local",
+  "interface": {
+    "displayName": "学习 PPT 本地插件"
+  },
+  "plugins": [
+    {
+      "name": "learning-ppt-workshop",
+      "source": {
+        "source": "local",
+        "path": "./learning-ppt-workshop"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "规划知识树与章节"
+  short_description: "用整体知识树划分连贯章节，估算页数并确认前后章节的逻辑联系"
+  default_prompt: "使用 $ppt-knowledge-plan 按学习 PPT 工作坊流程完成当前阶段。"

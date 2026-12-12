@@ -1,0 +1,23 @@
+{
+  "name": "learning-ppt-workshop",
+  "version": "1.0.1",
+  "description": "从知识边界到整体知识树，再逐页确认知识图谱并生成教学 PPT。",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "学习 PPT 工作坊",
+    "shortDescription": "确认知识边界、规划连贯章节、逐页确认知识树后生成",
+    "longDescription": "包含三个协作技能。先确认讲什么及概念关系，再用树组织章节与页数，最后每页讨论知识树并经用户确认后生成。保留审批记录与跨会话进度。",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "整理学习 PPT：先与我确认知识边界和概念关系，再画整体知识树规划章节，逐页讨论知识树，确认后才生成当前页。"
+    ]
+  }
+}

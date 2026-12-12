@@ -1,0 +1,4 @@
+interface:
+  display_name: "逐页确认与生成"
+  short_description: "每页先讨论并确认知识树，再生成与检查当前页，保留跨窗口进度"
+  default_prompt: "使用 $ppt-page-workshop 按学习 PPT 工作坊流程完成当前阶段。"
