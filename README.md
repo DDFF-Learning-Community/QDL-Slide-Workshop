@@ -47,3 +47,7 @@ codex plugin add learning-ppt-workshop@learning-ppt-local
 - [ppt-knowledge-scope](learning-ppt-local/learning-ppt-workshop/skills/ppt-knowledge-scope/SKILL.md) 确认学习目标、范围和概念关系。
 - [ppt-knowledge-plan](learning-ppt-local/learning-ppt-workshop/skills/ppt-knowledge-plan/SKILL.md) 把整体知识树转换成章节和页面计划。
 - [ppt-page-workshop](learning-ppt-local/learning-ppt-workshop/skills/ppt-page-workshop/SKILL.md) 逐页讨论、确认、生成和记录进度。
+
+## 参与开发
+
+从 [贡献指南](CONTRIBUTING.md) 了解个人分支、验证和发布流程。使用 Agent 开发时请阅读 [AGENTS.md](AGENTS.md)。版本变化见 [更新记录](CHANGELOG.md)。

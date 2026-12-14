@@ -1,0 +1,17 @@
+name: 报告问题
+description: 提供可以复现的学习流程或插件问题
+title: "[Bug] "
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: 插件版本、使用环境与复现步骤
+      description: 请移除对话中的个人信息。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期结果与实际结果
+    validations:
+      required: true

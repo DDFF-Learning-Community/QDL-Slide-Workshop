@@ -1,0 +1,20 @@
+name: Validate QDL
+on:
+  push:
+    branches: [main, develop, 'dev/**', 'hotfix/**']
+  pull_request:
+    branches: [main, develop]
+  merge_group:
+permissions:
+  contents: read
+jobs:
+  validate:
+    name: QDL validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - shell: pwsh
+        run: ./scripts/validate.ps1
