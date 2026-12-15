@@ -1,5 +1,7 @@
 # QDL Slide Workshop
 
+**简体中文** · [English](README.en.md)
+
 **Question-Driven Learning · 和 Agent 一边追问、一边做课件。**
 
 QDL Slide Workshop 是一组 Codex 插件技能。你从一个想弄懂的问题出发，Agent 和你讨论概念、梳理知识树，再把每个已经确认的问题做成一页教学幻灯片。最后得到一份沿着你实际学习路径展开的课件。
