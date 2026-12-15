@@ -1,6 +1,6 @@
 {
   "name": "learning-ppt-workshop",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "从知识边界到整体知识树，再逐页确认知识图谱并生成教学 PPT。",
   "author": {
     "name": "Local developer"
